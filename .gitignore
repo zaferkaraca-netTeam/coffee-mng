@@ -44,3 +44,4 @@ apps/web/public/sw.js.map
 .mcp.json
 .repowise/
 .claude/CLAUDE.md
+.github/copilot-instructions.md
