@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /ops
+Disallow: /admin
+Disallow: /kitchen
+Disallow: /api
+Sitemap: https://cafeos.zk.net.tr/sitemap.xml

@@ -35,6 +35,14 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="tr" suppressHydrationWarning>
       <body>
+          <script async src="https://www.googletagmanager.com/gtag/js?id=G-H3G3JP8DZ1"></script>
+          <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-H3G3JP8DZ1');
+          </script>
+        
         <PWARegister />
         {children}
       </body>
